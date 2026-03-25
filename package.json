@@ -65,5 +65,6 @@
             "predeploy": "npm run build",
             "deploy": "gh-pages -d build"
       },
+      "homepage": "https://brianl6202.github.io/CLAUDECODE_TREASUREGAME",
       "type": "module"
 }

@@ -19,7 +19,8 @@
       "Bash(powershell -Command \"Stop-Process -Id 13564, 26228 -Force -ErrorAction SilentlyContinue; Write-Host 'done'\")",
       "Bash(vercel:*)",
       "Bash(gh auth:*)",
-      "Bash(git --version)"
+      "Bash(git --version)",
+      "Bash(npm --version)"
     ]
   }
 }
