@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx kill-port:*)",
+      "Bash(taskkill /F /IM node.exe)",
+      "mcp__ide__getDiagnostics",
+      "Bash(find /c/WS_SITE_PRJ/ClaudeCode_TreasureGame/src -type f -not -path */node_modules/*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s -X POST http://localhost:3001/api/signup -H \"Content-Type: application/json\" -d '{\"\"username\"\":\"\"debuguser\"\",\"\"password\"\":\"\"pass123\"\"}')",
+      "Bash(curl -s -X POST http://localhost:3001/api/signin -H \"Content-Type: application/json\" -d '{\"\"username\"\":\"\"debuguser\"\",\"\"password\"\":\"\"pass123\"\"}')",
+      "Bash(node -e \":*)",
+      "Bash(curl -s -X POST http://localhost:3001/api/signin -H \"Content-Type: application/json\" -d '{\"\"\"\"username\"\"\"\":\"\"\"\"debuguser\"\"\"\",\"\"\"\"password\"\"\"\":\"\"\"\"wrongpass\"\"\"\"}')",
+      "Bash(xxd)",
+      "Bash(curl -s -X POST http://localhost:3001/api/signup -H \"Content-Type: application/json\" -d '{\"\"username\"\":\"\"newuser\"\",\"\"password\"\":\"\"test1234\"\"}')",
+      "Bash(curl -s -X POST http://localhost:3001/api/signin -H \"Content-Type: application/json\" -d '{\"\"username\"\":\"\"newuser\"\",\"\"password\"\":\"\"test1234\"\"}')",
+      "Bash(cmd /c \"taskkill /F /IM node.exe\" 2>&1)",
+      "Bash(cmd /c \"taskkill /F /PID 13564 /PID 26228\" 2>&1)",
+      "Bash(powershell -Command \"Stop-Process -Id 13564, 26228 -Force -ErrorAction SilentlyContinue; Write-Host 'done'\")",
+      "Bash(vercel:*)",
+      "Bash(gh auth:*)",
+      "Bash(git --version)",
+      "Bash(npm --version)"
+    ]
+  }
+}
